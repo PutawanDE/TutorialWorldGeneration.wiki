@@ -41,7 +41,7 @@ SubSampledNoise(Noise source, Vector3f zoom, int sampleRate)
 ```
 The `source` is the noise generator. For example in the second terrain, we use `new BrownianNoise(new PerlinNoise(seed + 2), 8)`. The `zoom` is `0.001f, 0.001f, 1f` - default value for z axis is 1 as noise map is 2D. The `sampleRate` is `1`.
 
-Now some of you might wander "What is `Vector3f zoom` used for?". The `zoom` is used to zoom in/out the noise map and adjusting noise's frequency. Let's look at some examples - we still use mountain terrains as examples for clearer images.
+Now some of you might wonder "What is `Vector3f zoom` used for?". The `zoom` is used to zoom in/out the noise map and adjusting noise's frequency. Let's look at some examples - we still use mountain terrains as examples for clearer images.
 
 ![NoiseMapZoom0.001](https://raw.githubusercontent.com/PutawanDE/TutorialWorldGeneration/noiseWiki/images/Noise/NoiseMapZoom0.001.png)
 
@@ -74,13 +74,13 @@ For `BrownianNoise`, in this tutorial, we use it to create mountains. We use it 
 
 ![TerrainOctave2](https://raw.githubusercontent.com/PutawanDE/TutorialWorldGeneration/noiseWiki/images/Noise/brownianPerlinOctave4.png)
 
-The mountains are more rounded and also the gap (valley) between each one are wider. It seems like it has less details and the mountains are more spread.
+The mountains are more rounded and also the gaps (valleys) between each one are wider. It seems like it has less details and the mountains are more spread.
 
 ![TerrainOctave8](https://raw.githubusercontent.com/PutawanDE/TutorialWorldGeneration/noiseWiki/images/Noise/brownianPerlinOctave8.png)
 
 2 octaves  vs. 8 octaves . Same position.
 
-`octaves` is used to determine how many noise maps (functions) - in this case `PerlinNoise` - to be cobined to form 1 single noise map. So, more octaves, more noise maps combined, more details and more calculation.
+`octaves` is used to determine how many noise maps (functions) - in this case `PerlinNoise` - to be combined to form 1 single noise map. So, more octaves, more noise maps combined, more details and more calculation.
 
 ### White Noise
 
