@@ -2,7 +2,7 @@
 
 ## Applying Noise - How to?
 
-Some of the following terrains are already covered in this tutorial - from [Noise Sampling](Noise-Sampling) and [Facet Modification](Facet-Modification).
+Some of the following terrains are covered in this tutorial - in [Noise Sampling](Noise-Sampling) and [Facet Modification](Facet-Modification).
 
 ### Simple - `SimplexNoise`
 
@@ -14,7 +14,7 @@ public void setSeed(long seed) {
     terrainNoise = new SubSampledNoise(new SimplexNoise(seed), new Vector2f(0.01f, 0.01f), 1);
 }
 ```
-The noise generates random numbers between -1 and 1. We get this result by scale up (multiply) the random numbers and use them  to set world. We also use `SubsampledNoise` to smooth out the terrain by gradually get to various noise values - lerping between them. As you can see, we have a lot of parameters set in `SubSampledNoise`. We will discuss this later with examples.
+The noise generates random numbers between -1 and 1. We get this result by scaling up (multiplying) the random numbers and use them  to build up world. We also use `SubsampledNoise` to smooth out the terrain by gradually get to various noise values - lerping between them. As you can see, we have a lot of parameters set in `SubSampledNoise`. We will discuss this later with examples.
 
 ### Noise Overlaying - `BrownianNoise`
 
