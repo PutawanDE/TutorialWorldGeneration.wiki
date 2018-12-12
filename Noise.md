@@ -22,15 +22,15 @@ In procedural generation, noise is important to generate a terrain. In this tuto
 
 ![Perlin Noise Graph](https://raw.githubusercontent.com/PutawanDE/TutorialWorldGeneration/noiseWiki/images/Noise/perlinNoiseGraph.png)
 
-`PerlinNoise` works by generating a random number between -1 and 1 which is related to the previous and next random numbers. As you can see the line is smooth, that means the differences between each random values are not much. This can help to create a smoother and more organic terrain.
+`PerlinNoise` works by generating a random number between -1 and 1 which is related to the previous and next random numbers. As you can see the line is smooth, that means the differences between each random value are not much. This can help to create a smoother and more organic terrain.
 
-For even more realistic terrain, we can overlay multiple noise maps over each other using `BrownianNoise`. We can adjust noise frequencies, scales and amplitudes of each different overlaying noise maps. In this tutorial, this technic is used to create mountains.
+For even more realistic terrain, we can overlay multiple noise maps over each other using `BrownianNoise`. We can adjust noise frequencies, scales and amplitudes of each different overlaying noise map. In this tutorial, this technique is used to create mountains.
 
-You can think like the noise behaves like a wave with a bunch of random numbers along. It has frequency, amplitude and wavelength.
+You may think that the noise behaves like a wave with a bunch of random numbers. It has frequency, amplitude and wavelength.
 
 **Frequency** - the number of cycles per unit length of a noise function outputs.
 
-**Amplitude** - the maximum output values of the noise function. This maximum point is called as crest.
+**Amplitude** - the maximum output values of the noise function. The point at maximum is called "crest".
 
 **Wavelength** - the distance between two consecutive crests or troughs of a wave
 
