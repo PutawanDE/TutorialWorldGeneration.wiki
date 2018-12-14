@@ -38,4 +38,4 @@ You may think that the noise behaves like a wave with a bunch of random numbers.
 
 **Octave** - number of noise functions added together to form one function. This is used in `BrownianNoise`. Usually, each octave apart has double the frequency.
 
-**If you want to learn more about noise - its usages and application, you may take a look at some samples and details on different types of noise and when to use which: [Noise in World Generation](Noise-in-World).**
+**If you want to learn more about noise - its usages and application, you may take a look at some samples and details on different types of noise and when to use which: [Noise in World Generation](Noise-in-World-Generation).**
