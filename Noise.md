@@ -1,3 +1,5 @@
+| [Noise - Overview](Noise) | [Noise in World Generation](Noise-in-World) | [Noise Implementation](Noise-Implementation)
+
 ## Overview
 
 Noise generators are similar to random number generators, but provide a deterministic value per coordinate in space. 
@@ -26,7 +28,7 @@ In procedural generation, noise is important to generate a terrain. In this tuto
 
 For even more realistic terrain, we can overlay multiple noise maps over each other using `BrownianNoise`. We can adjust noise frequencies, scales and amplitudes of each different overlaying noise map. In this tutorial, this technique is used to create mountains.
 
-You may think that the noise behaves like a wave with a bunch of random numbers. It has frequency, amplitude and wavelength.
+You may think that the noise behaves like a wave with a bunch of random numbers. It has frequency, amplitude and wavelength. Here are some nice terms to know:
 
 **Frequency** - the number of cycles per unit length of a noise function outputs.
 
@@ -36,4 +38,4 @@ You may think that the noise behaves like a wave with a bunch of random numbers.
 
 **Octave** - number of noise functions added together to form one function. This is used in `BrownianNoise`. Usually, each octave apart has double the frequency.
 
-[Noise Application](Noise-Application)
+**If you want to learn more about noise - its usages and application, you may take a look at some samples and details on different types of noise and when to use which: [Noise in World Generation](Noise-in-World).**

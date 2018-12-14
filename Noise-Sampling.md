@@ -32,6 +32,6 @@ Progress! Now we have some rolling hills.
 
 ![image](https://raw.githubusercontent.com/Terasology/TutorialWorldGeneration/master/images/Noise%20Sampling.png)
 
-[Read more about Noise](Noise)
+If you want to learn more about noise - its mechanics and usages, please head to [Noise](Noise) page.
 
 [Next: Facet Modification](Facet-Modification)
