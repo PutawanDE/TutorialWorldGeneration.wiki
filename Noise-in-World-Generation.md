@@ -1,4 +1,4 @@
-| [Noise - Overview](Noise) | [Noise in World Generation](Noise-in-World) | [Noise Implementation](Noise-Implementation)
+| [Noise - Overview](Noise) | [Noise in World Generation](Noise-in-World-Generation) | [Noise Implementation](Noise-Implementation)
 
 This page explains usages of different types of noise, basic mechanics and implementation. You can read detailed implementation in [Noise Implementation](Noise-Implementation) page. 
 

@@ -1,4 +1,4 @@
-| [Noise - Overview](Noise) | [Noise in World Generation](Noise-in-World) | [Noise Implementation](Noise-Implementation)
+| [Noise - Overview](Noise) | [Noise in World Generation](Noise-in-World-Generation) | [Noise Implementation](Noise-Implementation)
 
 This page explains the detailed implementation and paremeters of `BrownianNoise` and `SubSampledNoise`, covering their mechanics and usages.
 
