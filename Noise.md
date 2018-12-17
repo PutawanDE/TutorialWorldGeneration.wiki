@@ -16,17 +16,17 @@ The `FastNoise` class is a bit different as it works on discrete numbers. This i
 
 *Originally added at https://github.com/MovingBlocks/Terasology/wiki/Randomness-and-Noise*
 
-For terrain generation, the brigther the area, the higher the elevation. The brighter, the higher the random numbers at that area.
+For terrain generation, the brighter the area, the higher the elevation. The brighter, the higher the random numbers at that area.
 
 ## How does the noise work?
 
-In procedural generation, noise is important to generate a terrain. In this tutorial, we use `SimplexNoise` to generate a simple terrain with some rolling hills. `SimplexNoise` works similar to `PerlinNoise` but with faster performance. Below is a graph which represents the random values generated using Perlin Noise. We use these random values to further building up world and terrain.
+In procedural generation, noise is important to generate a terrain. In this tutorial, we use `SimplexNoise` to generate a simple terrain with some rolling hills. `SimplexNoise` works similar to `PerlinNoise` but with faster performance. Below is a graph which represents the random values generated using Simplex Noise. We use these random values to further building up world and terrain.
 
-![Perlin Noise Graph](https://raw.githubusercontent.com/PutawanDE/TutorialWorldGeneration/noiseWiki/images/Noise/perlinNoiseGraph.png)
+![Perlin Noise Graph](https://raw.githubusercontent.com/PutawanDE/TutorialWorldGeneration/wikiImages/images/Noise/simplexNoiseGraph.png)
 
-`PerlinNoise` works by generating a random number between -1 and 1 which is related to the previous and next random numbers. As you can see the line is smooth, that means the differences between each random value are not much. This can help to create a smoother and more organic terrain.
+`SimplexNoise` works by generating a random number between -1 and 1 which is related to the previous and next random numbers. As you can see the line is smooth, that means the differences between each random value are not much. This can help to create a smoother and more organic terrain.
 
-For even more realistic terrain, we can overlay multiple noise maps over each other using `BrownianNoise`. We can adjust noise frequencies, scales and amplitudes of each different overlaying noise map. In this tutorial, this technique is used to create mountains.
+For even more realistic terrain, we can overlay multiple noise maps over each other using `BrownianNoise`. We can adjust noise frequencies, scales and amplitudes of each different overlaying noise map. Later on, we will use this technique to create mountains.
 
 You may think that the noise behaves like a wave with a bunch of random numbers. It has frequency, amplitude and wavelength. Here are some nice terms to know:
 
