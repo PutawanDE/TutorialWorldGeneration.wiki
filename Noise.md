@@ -22,7 +22,7 @@ For terrain generation, the brighter the area, the higher the elevation. The bri
 
 In procedural generation, noise is important to generate a terrain. In this tutorial, we use `SimplexNoise` to generate a simple terrain with some rolling hills. `SimplexNoise` works similar to `PerlinNoise` but with faster performance. Below is a graph which represents the random values generated using Simplex Noise. We use these random values to further building up world and terrain.
 
-![Perlin Noise Graph](https://raw.githubusercontent.com/PutawanDE/TutorialWorldGeneration/wikiImages/images/Noise/simplexNoiseGraph.png)
+![Simplex Noise Graph](images/simplexNoiseGraph.png)
 
 `SimplexNoise` works by generating a random number between -1 and 1 which is related to the previous and next random numbers. As you can see the line is smooth, that means the differences between each random value are not much. This can help to create a smoother and more organic terrain.
 
